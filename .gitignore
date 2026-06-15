@@ -1,0 +1,8 @@
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Node (依存ゼロ運用だが念のため)
+node_modules/

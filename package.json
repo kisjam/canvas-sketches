@@ -1,0 +1,11 @@
+{
+  "name": "canvas-sketches",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Canvas でスケッチを量産する、ビルド不要・依存ゼロの試作環境",
+  "type": "module",
+  "scripts": {
+    "dev": "npx -y serve .",
+    "start": "python3 -m http.server 8000"
+  }
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canvas Sketches</title>
+  <link rel="stylesheet" href="./src/ui/style.css" />
+</head>
+<body>
+  <main id="stage">
+    <canvas id="c"></canvas>
+  </main>
+
+  <aside id="panel">
+    <header class="panel__head">
+      <select id="sketch-select" title="スケッチを切り替え"></select>
+      <a href="./gallery.html" class="panel__link" title="一覧">⊞</a>
+      <span id="fps" class="panel__fps">-- fps</span>
+    </header>
+
+    <div class="panel__transport">
+      <button id="btn-toggle" data-act="toggle" title="再生 / 一時停止 (Space)">⏸</button>
+      <button id="btn-restart" data-act="restart" title="リスタート (R)">⟲</button>
+      <button id="btn-save" data-act="save" title="PNG保存 (S)">⤓ PNG</button>
+      <button id="btn-reset" data-act="reset" title="パラメータを初期値へ">初期化</button>
+    </div>
+
+    <div class="panel__seed">
+      <label for="seed-input">seed</label>
+      <input id="seed-input" type="text" spellcheck="false" title="シード値 (同じ値なら同じ結果)" />
+      <button id="seed-random" title="ランダムなシード">🎲</button>
+    </div>
+
+    <div id="controls" class="panel__controls"></div>
+
+    <footer class="panel__foot">
+      <span class="hint">Space 再生/停止 ・ R リスタート ・ S 保存 ・ H パネル開閉</span>
+    </footer>
+  </aside>
+
+  <button id="panel-handle" title="パネル開閉 (H)">≡</button>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
